@@ -1,0 +1,21 @@
+
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Java build
+target/
+*.class
+
+# Node
+node_modules/
+dist/
+
+# Python env
+venv/
+.env
+
+# models and logs (keep for distribution if needed)
+models/
+logs/

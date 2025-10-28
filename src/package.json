@@ -1,0 +1,31 @@
+{
+  "name": "user-boutique",
+  "version": "1.0.0",
+  "description": "User Boutique - ML-powered custom tailoring platform with Java & MongoDB backend",
+  "main": "App.tsx",
+  "scripts": {
+    "start": "echo 'Frontend dev server (managed by Figma Make)'",
+    "build": "echo 'Build script for production deployment'",
+    "backend": "cd project/backend && mvn spring-boot:run",
+    "test": "echo 'Test script placeholder'"
+  },
+  "keywords": [
+    "tailoring",
+    "mongodb",
+    "java",
+    "spring-boot",
+    "machine-learning",
+    "custom-clothing",
+    "fashion-tech"
+  ],
+  "author": "User Boutique Team",
+  "license": "MIT",
+  "dependencies": {},
+  "engines": {
+    "node": ">=16.0.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "http.//github.com/user-boutique/platform"
+  }
+}

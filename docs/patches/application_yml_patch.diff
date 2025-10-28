@@ -1,0 +1,17 @@
+
+--- application.yml (original)
++++ application.yml (suggested)
+@@
+-spring:
+-  data:
+-    mongodb:
+-      uri: mongodb://username:password@localhost:27017/userboutique
++spring:
++  data:
++    mongodb:
++      uri: ${MONGODB_URI:mongodb://localhost:27017/userboutique}
+@@
+-server:
+-  port: 8080
++server:
++  port: ${SERVER_PORT:8080}
